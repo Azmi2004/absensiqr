@@ -1,0 +1,6 @@
+{
+  "name": "AbsenQR SMK",
+  "description": "Sistem absensi siswa SMK berbasis QR Code dengan rekap kehadiran, export Excel, dan integrasi Firebase Firestore.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
